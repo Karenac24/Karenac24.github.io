@@ -1,17 +1,24 @@
 /* ==================================================
    KAREN CONTRERAS PORTFOLIO WEBSITE
    FINAL.CSS
+   Mobile First Design
+================================================== */
+
+/* ==================================================
+   CSS VARIABLES
 ================================================== */
 
 :root {
 
     --navy: #0f172a;
     --navy-light: #1e3a8a;
+
     --blue: #3b82f6;
     --blue-light: #93c5fd;
 
     --background: #f8fafc;
     --card: #ffffff;
+
     --text: #1e293b;
     --white: #ffffff;
 
@@ -69,9 +76,9 @@ body {
     left: 10px;
     top: 10px;
 
-    background: yellow;
+    background: #ffff00;
 
-    color: black;
+    color: #000000;
 
     padding: 10px;
 
@@ -97,11 +104,11 @@ select:focus {
 
 img {
 
-    display: block;
-
     max-width: 100%;
 
     height: auto;
+
+    display: block;
 }
 
 .container {
@@ -126,9 +133,9 @@ img {
 
     text-align: center;
 
-    color: var(--navy);
-
     margin-bottom: 2rem;
+
+    color: var(--navy);
 }
 
 .section-intro {
@@ -185,7 +192,7 @@ header .container {
 
     border: none;
 
-    padding: 1rem;
+    padding: 0.9rem 1rem;
 
     border-radius: var(--radius);
 
@@ -194,8 +201,6 @@ header .container {
 
 .nav-links {
 
-    list-style: none;
-
     display: none;
 
     flex-direction: column;
@@ -203,6 +208,8 @@ header .container {
     gap: 1rem;
 
     margin-top: 1rem;
+
+    list-style: none;
 }
 
 .nav-links.active {
@@ -225,7 +232,7 @@ header .container {
 }
 
 /* ==================================================
-   HERO
+   HERO SECTION
 ================================================== */
 
 .hero {
@@ -288,19 +295,19 @@ header .container {
 
     border-radius: var(--radius);
 
-    text-decoration: none;
+    min-height: 48px;
 
     padding: 1rem 1.25rem;
 
-    min-height: 48px;
+    text-decoration: none;
+
+    cursor: pointer;
 
     display: inline-flex;
 
-    justify-content: center;
-
     align-items: center;
 
-    cursor: pointer;
+    justify-content: center;
 
     transition: var(--transition);
 }
@@ -403,10 +410,6 @@ th {
 
 .project-card img {
 
-    width: 100%;
-
-    height: auto;
-
     border-radius: var(--radius);
 
     margin-bottom: 1rem;
@@ -414,18 +417,13 @@ th {
 
 .project-card h3 {
 
-    color: var(--navy-light);
-
     margin-bottom: 0.75rem;
-}
 
-.project-card p {
-
-    font-size: 0.95rem;
+    color: var(--navy-light);
 }
 
 /* ==================================================
-   CONTACT FORM
+   FORM
 ================================================== */
 
 form {
@@ -444,7 +442,7 @@ legend {
 
     font-weight: bold;
 
-    margin-bottom: 0.3rem;
+    margin-bottom: .35rem;
 }
 
 input,
@@ -453,7 +451,7 @@ select {
 
     width: 100%;
 
-    padding: 0.85rem;
+    padding: .85rem;
 
     margin-bottom: 1rem;
 
@@ -479,7 +477,7 @@ fieldset label {
 
     display: block;
 
-    margin-top: 0.5rem;
+    margin-top: .5rem;
 }
 
 input[type="radio"],
@@ -487,7 +485,7 @@ input[type="checkbox"] {
 
     width: auto;
 
-    margin-right: 0.5rem;
+    margin-right: .5rem;
 }
 
 #form-feedback {
@@ -525,7 +523,11 @@ footer {
     color: white;
 }
 
-.dark-mode header,
+.dark-mode header {
+
+    background: #000814;
+}
+
 .dark-mode footer {
 
     background: #000814;
@@ -541,11 +543,6 @@ footer {
     background: #1e293b;
 
     color: white;
-}
-
-.dark-mode .project-card h3 {
-
-    color: var(--blue-light);
 }
 
 .dark-mode table {
