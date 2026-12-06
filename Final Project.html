@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Karen Contreras | Information Technology Portfolio
+    </title>
+
+    <meta
+        name="description"
+        content="Karen Contreras Information Technology student portfolio showcasing projects, skills, education, and career goals.">
+
+    <link rel="stylesheet" href="final.css">
+
+</head>
+
+<body>
+
+    <!-- Skip Link -->
+
+    <a href="#main-content"
+       class="skip-link">
+
+        Skip to Main Content
+
+    </a>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="container">
+
+            <h1 class="logo">
+
+                Karen Contreras
+
+            </h1>
+
+            <button
+                id="menu-btn"
+                class="menu-btn"
+                aria-expanded="false"
+                aria-controls="nav-links">
+
+                Menu
+
+            </button>
+
+            <nav aria-label="Main Navigation">
+
+                <ul
+                    id="nav-links"
+                    class="nav-links">
+
+                    <li>
+                        <a href="#home">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#about">
+                            About Me
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#skills">
+                            Skills
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#projects">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+
+    <main id="main-content">
+
+        <!-- Hero Section -->
+
+        <section
+            id="home"
+            class="hero">
+
+            <div class="hero-content">
+
+                <h2>
+                    Information Technology Student
+                </h2>
+
+                <p>
+
+                    Aspiring IT professional focused on web
+                    development, programming, technical support,
+                    accessibility, and system administration.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects"
+                       class="btn">
+
+                        View My Projects
+
+                    </a>
+
+                    <button
+                        id="theme-toggle"
+                        class="btn secondary-btn">
+
+                        Toggle Theme
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About -->
+
+        <section
+            id="about"
+            class="section"
+            aria-labelledby="about-heading">
+
+            <h2 id="about-heading">
+
+                About Me
+
+            </h2>
+
+            <div class="about-content">
+
+                <p>
+
+                    Hello! My name is Karen Contreras.
+
+                    I am an Information Technology student at
+                    Florida International University and a
+                    transfer student from Miami Dade College.
+
+                    My interests include web development,
+                    responsive design, accessibility,
+                    programming, technical support,
+                    cybersecurity awareness, and system
+                    administration.
+
+                    Through my coursework I have developed
+                    experience using HTML5, CSS3,
+                    JavaScript, Java programming,
+                    GitHub version control,
+                    accessibility standards,
+                    and technical writing.
+
+                    My goal is to begin a career in IT support
+                    and continue building my skills toward
+                    systems administration and technology
+                    management.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Skills -->
+
+        <section
+            id="skills"
+            class="section"
+            aria-labelledby="skills-heading">
+
+            <h2 id="skills-heading">
+
+                Technical Skills
+
+            </h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th scope="col">
+                                Skill
+                            </th>
+
+                            <th scope="col">
+                                Level
+                            </th>
+
+                            <th scope="col">
+                                Experience
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>HTML5</td>
+                            <td>Intermediate</td>
+                            <td>Web Development</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>CSS3</td>
+                            <td>Intermediate</td>
+                            <td>Responsive Design</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>JavaScript</td>
+                            <td>Beginner - Intermediate</td>
+                            <td>DOM Manipulation</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Java</td>
+                            <td>Intermediate</td>
+                            <td>Programming Coursework</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>GitHub</td>
+                            <td>Intermediate</td>
+                            <td>Version Control</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Technical Writing</td>
+                            <td>Intermediate</td>
+                            <td>ENC 3213 Coursework</td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Projects -->
+
+        <section
+            id="projects"
+            class="section"
+            aria-labelledby="projects-heading">
+
+            <h2 id="projects-heading">
+
+                Projects
+
+            </h2>
+
+            <p class="section-intro">
+
+                The project cards below are dynamically
+                generated using JavaScript and displayed
+                through an array of objects.
+
+            </p>
+
+            <div
+                id="project-gallery"
+                class="project-grid">
+
+            </div>
+
+        </section>
+
+        <!-- Contact -->
+
+        <section
+            id="contact"
+            class="section"
+            aria-labelledby="contact-heading">
+
+            <h2 id="contact-heading">
+
+                Contact Me
+
+            </h2>
+
+            <form
+                id="contact-form"
+                novalidate
+                aria-describedby="form-feedback">
+
+                <label for="name">
+
+                    Name
+
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    required
+                    minlength="2"
+                    maxlength="50"
+                    pattern="[A-Za-z\s]+">
+
+                <label for="email">
+
+                    Email
+
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    required>
+
+                <label for="topic">
+
+                    Reason for Contact
+
+                </label>
+
+                <select id="topic">
+
+                    <option>
+                        General Question
+                    </option>
+
+                    <option>
+                        Project Discussion
+                    </option>
+
+                    <option>
+                        Professional Networking
+                    </option>
+
+                </select>
+
+                <fieldset>
+
+                    <legend>
+
+                        Preferred Contact Method
+
+                    </legend>
+
+                    <label for="contact-email">
+
+                        <input
+                            type="radio"
+                            id="contact-email"
+                            name="contactMethod"
+                            value="Email">
+
+                        Email
+
+                    </label>
+
+                    <label for="contact-phone">
+
+                        <input
+                            type="radio"
+                            id="contact-phone"
+                            name="contactMethod"
+                            value="Phone">
+
+                        Phone
+
+                    </label>
+
+                </fieldset>
+
+                <label for="meeting-date">
+
+                    Preferred Meeting Date
+
+                </label>
+
+                <input
+                    type="date"
+                    id="meeting-date">
+
+                <label for="newsletter">
+
+                    <input
+                        type="checkbox"
+                        id="newsletter">
+
+                    Receive Portfolio Updates
+
+                </label>
+
+                <label for="message">
+
+                    Message
+
+                </label>
+
+                <textarea
+                    id="message"
+                    rows="6"
+                    required
+                    minlength="10"
+                    maxlength="500"></textarea>
+
+                <button
+                    type="submit"
+                    class="btn">
+
+                    Submit Message
+
+                </button>
+
+                <p
+                    id="form-feedback"
+                    aria-live="polite">
+
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            ©
+            <span id="current-year"></span>
+
+            Karen Contreras |
+            Information Technology Portfolio
+
+        </p>
+
+    </footer>
+
+    <script src="C:\Users\kabig\OneDrive - Florida International University\Documents\COP 3835\Final script.js"></script>
+
+</body>
+
+</html>
