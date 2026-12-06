@@ -1,0 +1,652 @@
+/* ==================================================
+   KAREN CONTRERAS PORTFOLIO WEBSITE
+   FINAL.CSS
+================================================== */
+
+:root {
+
+    --navy: #0f172a;
+    --navy-light: #1e3a8a;
+    --blue: #3b82f6;
+    --blue-light: #93c5fd;
+
+    --background: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --white: #ffffff;
+
+    --border: #d1d5db;
+
+    --shadow:
+        0 6px 15px rgba(0, 0, 0, 0.12);
+
+    --radius: 12px;
+
+    --transition: 0.3s ease;
+}
+
+/* ==================================================
+   RESET
+================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: var(--background);
+
+    color: var(--text);
+
+    line-height: 1.6;
+
+    overflow-x: hidden;
+}
+
+/* ==================================================
+   ACCESSIBILITY
+================================================== */
+
+.skip-link {
+
+    position: absolute;
+
+    left: -9999px;
+    top: auto;
+}
+
+.skip-link:focus {
+
+    left: 10px;
+    top: 10px;
+
+    background: yellow;
+
+    color: black;
+
+    padding: 10px;
+
+    border-radius: 6px;
+
+    z-index: 1000;
+}
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus,
+select:focus {
+
+    outline: 3px solid var(--blue-light);
+
+    outline-offset: 3px;
+}
+
+/* ==================================================
+   GLOBAL STYLES
+================================================== */
+
+img {
+
+    display: block;
+
+    max-width: 100%;
+
+    height: auto;
+}
+
+.container {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 1rem;
+}
+
+.section {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 4rem 1rem;
+}
+
+.section h2 {
+
+    text-align: center;
+
+    color: var(--navy);
+
+    margin-bottom: 2rem;
+}
+
+.section-intro {
+
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: 0 auto 2rem;
+}
+
+/* ==================================================
+   HEADER
+================================================== */
+
+header {
+
+    background: var(--navy);
+
+    color: white;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 999;
+}
+
+header .container {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.logo {
+
+    font-size: 1.5rem;
+
+    font-weight: bold;
+}
+
+/* ==================================================
+   NAVIGATION
+================================================== */
+
+.menu-btn {
+
+    background: var(--blue);
+
+    color: white;
+
+    border: none;
+
+    padding: 1rem;
+
+    border-radius: var(--radius);
+
+    cursor: pointer;
+}
+
+.nav-links {
+
+    list-style: none;
+
+    display: none;
+
+    flex-direction: column;
+
+    gap: 1rem;
+
+    margin-top: 1rem;
+}
+
+.nav-links.active {
+
+    display: flex;
+}
+
+.nav-links a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+
+    color: var(--blue-light);
+}
+
+/* ==================================================
+   HERO
+================================================== */
+
+.hero {
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--navy),
+            var(--navy-light)
+        );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 6rem 1rem;
+}
+
+.hero-content {
+
+    max-width: 800px;
+
+    margin: auto;
+}
+
+.hero h2 {
+
+    font-size: 2rem;
+
+    margin-bottom: 1rem;
+}
+
+.hero p {
+
+    font-size: 1.1rem;
+
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1rem;
+}
+
+/* ==================================================
+   BUTTONS
+================================================== */
+
+.btn {
+
+    background: var(--blue);
+
+    color: white;
+
+    border: none;
+
+    border-radius: var(--radius);
+
+    text-decoration: none;
+
+    padding: 1rem 1.25rem;
+
+    min-height: 48px;
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    cursor: pointer;
+
+    transition: var(--transition);
+}
+
+.btn:hover {
+
+    background: var(--navy-light);
+}
+
+.secondary-btn {
+
+    background: #475569;
+}
+
+.secondary-btn:hover {
+
+    background: #334155;
+}
+
+/* ==================================================
+   ABOUT
+================================================== */
+
+.about-content {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    text-align: center;
+
+    font-size: 1.05rem;
+}
+
+/* ==================================================
+   TABLE
+================================================== */
+
+.table-container {
+
+    overflow-x: auto;
+}
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
+}
+
+th,
+td {
+
+    border: 1px solid var(--border);
+
+    padding: 1rem;
+
+    text-align: center;
+}
+
+th {
+
+    background: #e5e7eb;
+}
+
+/* ==================================================
+   PROJECTS
+================================================== */
+
+.project-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 1.5rem;
+}
+
+.project-card {
+
+    background: var(--card);
+
+    border-radius: var(--radius);
+
+    padding: 1.5rem;
+
+    box-shadow: var(--shadow);
+
+    text-align: center;
+
+    transition: var(--transition);
+}
+
+.project-card:hover {
+
+    transform: translateY(-5px);
+}
+
+.project-card img {
+
+    width: 100%;
+
+    height: auto;
+
+    border-radius: var(--radius);
+
+    margin-bottom: 1rem;
+}
+
+.project-card h3 {
+
+    color: var(--navy-light);
+
+    margin-bottom: 0.75rem;
+}
+
+.project-card p {
+
+    font-size: 0.95rem;
+}
+
+/* ==================================================
+   CONTACT FORM
+================================================== */
+
+form {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+label,
+legend {
+
+    font-weight: bold;
+
+    margin-bottom: 0.3rem;
+}
+
+input,
+textarea,
+select {
+
+    width: 100%;
+
+    padding: 0.85rem;
+
+    margin-bottom: 1rem;
+
+    border: 1px solid var(--border);
+
+    border-radius: 6px;
+
+    font-size: 1rem;
+}
+
+fieldset {
+
+    border: 1px solid var(--border);
+
+    border-radius: 6px;
+
+    padding: 1rem;
+
+    margin-bottom: 1rem;
+}
+
+fieldset label {
+
+    display: block;
+
+    margin-top: 0.5rem;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+
+    width: auto;
+
+    margin-right: 0.5rem;
+}
+
+#form-feedback {
+
+    margin-top: 1rem;
+
+    min-height: 25px;
+
+    font-weight: bold;
+}
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+footer {
+
+    background: var(--navy);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 2rem;
+}
+
+/* ==================================================
+   DARK MODE
+================================================== */
+
+.dark-mode {
+
+    background: #020617;
+
+    color: white;
+}
+
+.dark-mode header,
+.dark-mode footer {
+
+    background: #000814;
+}
+
+.dark-mode .section h2 {
+
+    color: var(--blue-light);
+}
+
+.dark-mode .project-card {
+
+    background: #1e293b;
+
+    color: white;
+}
+
+.dark-mode .project-card h3 {
+
+    color: var(--blue-light);
+}
+
+.dark-mode table {
+
+    background: #1e293b;
+
+    color: white;
+}
+
+.dark-mode th {
+
+    background: #334155;
+}
+
+.dark-mode td {
+
+    border-color: #4b5563;
+}
+
+.dark-mode input,
+.dark-mode textarea,
+.dark-mode select {
+
+    background: #334155;
+
+    color: white;
+
+    border-color: #4b5563;
+}
+
+.dark-mode fieldset {
+
+    border-color: #4b5563;
+}
+
+/* ==================================================
+   TABLET
+================================================== */
+
+@media (min-width: 768px) {
+
+    .menu-btn {
+
+        display: none;
+    }
+
+    .nav-links {
+
+        display: flex;
+
+        flex-direction: row;
+
+        gap: 2rem;
+
+        margin-top: 0;
+    }
+
+    .hero-buttons {
+
+        flex-direction: row;
+
+        justify-content: center;
+    }
+
+    .project-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+/* ==================================================
+   DESKTOP
+================================================== */
+
+@media (min-width: 1280px) {
+
+    .hero h2 {
+
+        font-size: 3rem;
+    }
+
+    .project-grid {
+
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+}
+
+/* ==================================================
+   REDUCED MOTION
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+
+        animation: none !important;
+
+        transition: none !important;
+
+        scroll-behavior: auto;
+    }
+}
