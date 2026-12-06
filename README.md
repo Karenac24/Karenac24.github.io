@@ -132,7 +132,7 @@ Used AI-assisted development tools to create, debug, and improve frontend code w
 
 GitHub Repository URL:
 
-https://github.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME.github.io
+https://github.com/Karenac24/Karenac24.github.io
 
 ---
 
@@ -140,7 +140,7 @@ https://github.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME.github.io
 
 Published Website URL:
 
-https://YOUR_GITHUB_USERNAME.github.io/
+https://Karenac24.github.io/
 
 ---
 
