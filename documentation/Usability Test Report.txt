@@ -1,0 +1,16 @@
+Test user: Friend
+
+Observation:
+
+1. Webpage was able to navigate between Home, About me, Skills, Projects and Contact Section without difficulty.
+
+2. Project screenshots appeared with relative descriptions making it easier to understand. 
+
+Improvement:
+
+View my Projects button was designed to be more prominent, so users can identify it easier. 
+
+
+Conclusion: 
+
+The website was easy to navigate and understand. Small adjustments to visual emphasis improved the overall user experience and helped important content stand out more clearly.
